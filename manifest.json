@@ -1,0 +1,30 @@
+{
+  "name": "AlignAll",
+  "id": "1639261684569418322",
+  "api": "1.0.0",
+  "main": "code.js",
+  "capabilities": [],
+  "enableProposedApi": false,
+  "documentAccess": "dynamic-page",
+  "editorType": [
+    "figma"
+  ],
+  "networkAccess": {
+    "allowedDomains": [
+      "none"
+    ]
+  },
+  "menu": [
+    { "name": "􀄮 Top Left", "command": "top-left" },
+    { "name": "􀄨 Top Center", "command": "top-center" },
+    { "name": "􀄯 Top Right", "command": "top-right" },
+    { "separator": true },
+    { "name": "􀄪 Center Left", "command": "center-left" },
+    { "name": "􁇝 Center", "command": "center-center" },
+    { "name": "􀄫 Center Right", "command": "center-right" },
+    { "separator": true },
+    { "name": "􀄰 Bottom Left", "command": "bottom-left" },
+    { "name": "􀄩 Bottom Center", "command": "bottom-center" },
+    { "name": "􀄱 Bottom Right", "command": "bottom-right" }
+  ]
+}
